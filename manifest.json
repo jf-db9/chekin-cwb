@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Total Express Nacional",
   "version": "6.1",
-  "description": "Ferramenta de Recebimento de Retornos - Nacional",
+  "description": "Ferramenta de Recebimento de Retornos",
   "permissions": ["activeTab"],
   "action": {},
   "content_scripts": [
